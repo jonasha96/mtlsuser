@@ -1,0 +1,10 @@
+displayName: mTLS User Authentication
+summary: Extracts a username from a verified client certificate's URI SAN and forwards it to the backend as an HTTP header.
+type: middleware
+
+import: github.com/jonasha96/mtlsuser
+
+testData:
+  headerName: "X-Remote-User"
+  uriPrefix: "urn:mtls:user:"
+  usernameRegex: "[a-zA-Z0-9]+"
